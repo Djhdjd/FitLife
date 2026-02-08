@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitLife - Фитнес-клуб</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">FitLife</div>
+            <ul class="nav-menu">
+                <li><a href="#" class="nav-link active" data-page="home">Главная</a></li>
+                <li><a href="#" class="nav-link" data-page="trainings">Тренировки</a></li>
+                <li><a href="#" class="nav-link" data-page="about">О клубе</a></li>
+                <li><a href="#" class="nav-link" data-page="ai">ИИ-ассистент</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Главная страница -->
+    <div id="home" class="page active">
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Добро пожаловать в FitLife</h1>
+                <p>Современный фитнес-клуб для достижения ваших целей</p>
+                <button class="cta-button" onclick="navigateTo('ai')">Начать с ИИ-тренером</button>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="container">
+                <h2>Почему выбирают нас</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">💪</div>
+                        <h3>Современное оборудование</h3>
+                        <p>Последние модели тренажеров от ведущих производителей</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">👨‍🏫</div>
+                        <h3>Опытные тренеры</h3>
+                        <p>Сертифицированные специалисты с многолетним опытом</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🤖</div>
+                        <h3>ИИ-ассистент</h3>
+                        <p>Персональный помощник для подбора программы тренировок</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⏰</div>
+                        <h3>Удобный график</h3>
+                        <p>Открыты 7 дней в неделю с 6:00 до 23:00</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Страница тренировок -->
+    <div id="trainings" class="page">
+        <section class="page-header">
+            <div class="container">
+                <h1>Наши тренировки</h1>
+                <p>Выберите направление, которое подходит именно вам</p>
+            </div>
+        </section>
+
+        <section class="trainings-section">
+            <div class="container">
+                <div class="training-grid">
+                    <div class="training-card">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='250'%3E%3Crect fill='%23ff6b6b' width='400' height='250'/%3E%3Ctext x='50%25' y='50%25' font-size='48' fill='white' text-anchor='middle' dominant-baseline='middle'%3E🏋️%3C/text%3E%3C/svg%3E" alt="Силовые тренировки">
+                        <div class="training-content">
+                            <h3>Силовые тренировки</h3>
+                            <p>Увеличение мышечной массы, развитие силы и выносливости. Работа со свободными весами и тренажерами.</p>
+                            <ul>
+                                <li>Базовые упражнения</li>
+                                <li>Изолированные упражнения</li>
+                                <li>Программы на массу</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="training-card">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='250'%3E%3Crect fill='%234ecdc4' width='400' height='250'/%3E%3Ctext x='50%25' y='50%25' font-size='48' fill='white' text-anchor='middle' dominant-baseline='middle'%3E🏃%3C/text%3E%3C/svg%3E" alt="Кардио">
+                        <div class="training-content">
+                            <h3>Кардио-тренировки</h3>
+                            <p>Сжигание жира, улучшение работы сердечно-сосудистой системы, повышение выносливости.</p>
+                            <ul>
+                                <li>Беговые дорожки</li>
+                                <li>Велотренажеры</li>
+                                <li>Групповые кардио-классы</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="training-card">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='250'%3E%3Crect fill='%2395e1d3' width='400' height='250'/%3E%3Ctext x='50%25' y='50%25' font-size='48' fill='white' text-anchor='middle' dominant-baseline='middle'%3E🧘%3C/text%3E%3C/svg%3E" alt="Функциональные">
+                        <div class="training-content">
+                            <h3>Функциональные тренировки</h3>
+                            <p>Развитие координации, баланса и гибкости. Упражнения с собственным весом и специальным оборудованием.</p>
+                            <ul>
+                                <li>CrossFit</li>
+                                <li>TRX-тренировки</li>
+                                <li>Функциональные петли</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="training-card">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='250'%3E%3Crect fill='%23f38181' width='400' height='250'/%3E%3Ctext x='50%25' y='50%25' font-size='48' fill='white' text-anchor='middle' dominant-baseline='middle'%3E👥%3C/text%3E%3C/svg%3E" alt="Групповые">
+                        <div class="training-content">
+                            <h3>Групповые программы</h3>
+                            <p>Занятия в группе под руководством опытного инструктора. Мотивация и поддержка единомышленников.</p>
+                            <ul>
+                                <li>Зумба и танцы</li>
+                                <li>Йога и пилатес</li>
+                                <li>Степ-аэробика</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Страница О клубе -->
+    <div id="about" class="page">
+        <section class="page-header">
+            <div class="container">
+                <h1>О нашем клубе</h1>
+                <p>FitLife - это больше, чем просто фитнес-клуб</p>
+            </div>
+        </section>
+
+        <section class="about-section">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2>Наша миссия</h2>
+                        <p>Мы создали FitLife, чтобы каждый мог достичь своих фитнес-целей в комфортной и мотивирующей атмосфере. Наш клуб оснащен современным оборудованием, а команда профессиональных тренеров всегда готова помочь вам на пути к здоровью и красоте.</p>
+                        
+                        <h2>Что мы предлагаем</h2>
+                        <ul class="about-list">
+                            <li>✓ Просторный тренажерный зал площадью 800 м²</li>
+                            <li>✓ Зоны кардио, силовых и функциональных тренировок</li>
+                            <li>✓ Студии для групповых занятий</li>
+                            <li>✓ Раздевалки с душевыми и сауной</li>
+                            <li>✓ Бесплатный Wi-Fi и парковка</li>
+                            <li>✓ Фитнес-бар с протеиновыми коктейлями</li>
+                        </ul>
+
+                        <h2>Наши ценности</h2>
+                        <p>Мы верим, что здоровый образ жизни должен быть доступен каждому. Поэтому мы предлагаем гибкие абонементы, индивидуальный подход и используем передовые технологии, включая ИИ-ассистента для персонализации тренировок.</p>
+                    </div>
+
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <div class="stat-number">5+</div>
+                            <div class="stat-label">Лет работы</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">2000+</div>
+                            <div class="stat-label">Активных членов</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">15</div>
+                            <div class="stat-label">Тренеров</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">24/7</div>
+                            <div class="stat-label">Поддержка ИИ</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-info">
+                    <h2>Контакты</h2>
+                    <div class="contact-grid">
+                        <div class="contact-item">
+                            <strong>Адрес:</strong>
+                            <p>г. Москва, ул. Спортивная, д. 15</p>
+                        </div>
+                        <div class="contact-item">
+                            <strong>Телефон:</strong>
+                            <p>+7 (495) 123-45-67</p>
+                        </div>
+                        <div class="contact-item">
+                            <strong>Email:</strong>
+                            <p>info@fitlife.ru</p>
+                        </div>
+                        <div class="contact-item">
+                            <strong>Режим работы:</strong>
+                            <p>Пн-Вс: 06:00 - 23:00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Страница ИИ-ассистента -->
+    <div id="ai" class="page">
+        <section class="page-header">
+            <div class="container">
+                <h1>ИИ-ассистент</h1>
+                <p>Ваш персональный фитнес-консультант</p>
+            </div>
+        </section>
+
+        <section class="ai-section">
+            <div class="container">
+                <div class="chat-container">
+                    <div class="chat-header">
+                        <div class="chat-avatar">🤖</div>
+                        <div>
+                            <h3>FitLife AI</h3>
+                            <span class="status">В сети</span>
+                        </div>
+                    </div>
+                    
+                    <div id="chatMessages" class="chat-messages">
+                        <div class="message bot-message">
+                            <div class="message-content">
+                                Привет! Я ИИ-ассистент FitLife 👋<br><br>
+                                Я помогу вам подобрать оптимальную программу тренировок. Просто напишите вашу цель:<br><br>
+                                • <strong>похудеть</strong> - для снижения веса<br>
+                                • <strong>набор массы</strong> - для роста мышц<br>
+                                • <strong>поддержка формы</strong> - для тонуса и здоровья
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="chat-input-container">
+                        <input type="text" id="userInput" class="chat-input" placeholder="Напишите вашу цель...">
+                        <button id="sendButton" class="send-button">Отправить</button>
+                    </div>
+
+                    <div class="quick-actions">
+                        <button class="quick-btn" onclick="sendQuickMessage('похудеть')">Похудеть</button>
+                        <button class="quick-btn" onclick="sendQuickMessage('набор массы')">Набор массы</button>
+                        <button class="quick-btn" onclick="sendQuickMessage('поддержка формы')">Поддержка формы</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
